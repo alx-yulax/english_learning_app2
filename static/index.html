@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Карточки для изучения английского</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Карточки для повторения</h1>
+            <div class="stats" id="stats">
+                <span id="ready-count">0</span> готово к повторению
+            </div>
+        </header>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Загрузка карточек...</p>
+        </div>
+
+        <div id="auth-screen" class="auth-screen" style="display: none;">
+            <div class="auth-content">
+                <h2>Авторизация</h2>
+                <p>Пожалуйста, откройте это приложение через Telegram</p>
+            </div>
+        </div>
+
+        <div id="no-cards" class="no-cards" style="display: none;">
+            <div class="no-cards-content">
+                <h2>🎉 Отлично!</h2>
+                <p>У вас нет карточек, готовых к повторению.</p>
+                <p>Все слова изучены!</p>
+            </div>
+        </div>
+
+        <div id="cards-container" class="cards-container"></div>
+
+        <div class="card-controls" id="card-controls" style="display: none;">
+            <button class="btn btn-wrong" onclick="markIncorrect()">❌ Неправильно</button>
+            <button class="btn btn-correct" onclick="markCorrect()">✅ Правильно</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
